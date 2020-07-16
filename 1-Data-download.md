@@ -9,7 +9,9 @@ Manual can be found [here](https://www.gnu.org/software/wget/manual/wget.html).
 
 **Linux**
 
-Just use `$ wget [option] http://url/to/filename` to download single files from the supplied URL.
+Open the terminal and go to the desired save directory.
+
+Use `$ wget [option] http://url/to/filename` to download single files from the supplied URL.
 
 If the URL of the parent directory is supplied, wget will try to retrieve all files from this directory. In this case you need to include the options `--no-parent` and `-r`, which make wget look into all folders within the parent directory.
 
@@ -23,10 +25,11 @@ _Option `--no-parent` makes sure `wget` never looks for files at the same or hig
 
 _Option `-A` lets us specify a list or expression of accepted file names or patterns. Multiple patterns can be supplied by simple separating them by a comma, i.e `-A jpg,gif`_
 
+_Option `-i [file]` or `--input-file=[file]` lets you specify a .txt file from which to read URLS (one line per URL)
 
 **Windows**
 
-- wget description
+- use a Unix-like command line utility such as Cygwin, then follow the same steps as for Linux
 
 ## Working with datasets 
 
