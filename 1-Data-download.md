@@ -25,7 +25,7 @@ _Option `--no-parent` makes sure `wget` never looks for files at the same or hig
 
 _Option `-A` lets us specify a list or expression of accepted file names or patterns. Multiple patterns can be supplied by simple separating them by a comma, i.e `-A jpg,gif`_
 
-_Option `-i [file]` or `--input-file=[file]` lets you specify a .txt file from which to read URLS (one line per URL)
+_Option `-i [file]` or `--input-file=[file]` lets you specify a .txt file from which to read URLS (one line per URL)_
 
 **Windows**
 
